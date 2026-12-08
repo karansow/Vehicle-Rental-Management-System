@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DriveLux | Vehicle Rental Management</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head><body><header>
+    <div class="logo">
+        <span class="logo-icon">D</span>
+        <h2>DriveLux</h2>
+    </div><nav>
+    <a href="#home">Home</a>
+    <a href="#vehicles">Vehicles</a>
+    <a href="#login">Login</a>
+    <a href="#register" class="nav-btn">Register</a>
+</nav>
+
+</header><section class="home" id="home"><div class="hero-content">
+    <span class="tagline">PREMIUM VEHICLE RENTAL SERVICE</span>
+
+    <h1>
+        Find Your Perfect Ride.<br>
+        <span>Drive Your Journey.</span>
+    </h1>
+
+    <p>
+        Discover comfort, convenience and freedom.
+        Choose your favourite vehicle and enjoy every journey with us.
+    </p>
+
+    <button id="exploreBtn">
+        Explore Vehicles <span>→</span>
+    </button>
+</div>
+
+<div class="hero-badge">
+    <span>✦</span>
+    <p>Drive with<br>Confidence</p>
+</div>
+
+</section><section class="vehicles-section" id="vehicles"><div class="section-heading">
+    <span>OUR COLLECTION</span>
+    <h2>Explore Our Vehicles</h2>
+    <p>Choose the perfect vehicle for your next journey.</p>
+</div>
+
+<div id="vehicleList"></div>
+
+</section><!-- LOGIN SECTION --><section id="login" class="info-section"><span>WELCOME BACK</span>
+<h2>Login to Your Account</h2>
+<p>Access your vehicle rental account.</p>
+
+<form id="loginForm" class="auth-form">
+
+    <input
+        type="text"
+        id="loginUsername"
+        placeholder="Enter Username"
+        required
+    >
+
+    <input
+        type="password"
+        id="loginPassword"
+        placeholder="Enter Password"
+        required
+    >
+
+    <button type="submit">Login</button>
+
+    <p id="loginMessage" class="form-message"></p>
+
+</form>
+
+</section><!-- REGISTER SECTION --><section id="register" class="info-section register-section"><span>JOIN DRIVELUX</span>
+<h2>Create Your Account</h2>
+<p>Register with us and make your journey easier.</p>
+
+<form id="registerForm" class="auth-form">
+
+    <input
+        type="text"
+        id="registerUsername"
+        placeholder="Enter Username"
+        required
+    >
+
+    <input
+        type="email"
+        id="registerEmail"
+        placeholder="Enter Email"
+        required
+    >
+
+    <input
+        type="password"
+        id="registerPassword"
+        placeholder="Enter Password"
+        required
+    >
+
+    <button type="submit">Register</button>
+
+    <p id="registerMessage" class="form-message"></p>
+
+</form>
+
+</section><footer>
+    <h2>DriveLux</h2>
+    <p>Premium Vehicle Rental Management System</p>
+    <p>© 2026 DriveLux. All Rights Reserved.</p>
+</footer><script src="script.js"></script>
+</body>
+</html>
